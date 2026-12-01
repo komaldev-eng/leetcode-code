@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1646-get-maximum-in-generated-array](https://github.com/komaldev-eng/leetcode-code/tree/master/1646-get-maximum-in-generated-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2574-left-and-right-sum-differences](https://github.com/komaldev-eng/leetcode-code/tree/master/2574-left-and-right-sum-differences) |
+| [3843-first-element-with-unique-frequency](https://github.com/komaldev-eng/leetcode-code/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/komaldev-eng/leetcode-code/tree/master/3866-first-unique-even-element) |
 ## Divide and Conquer
 |  |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0997-find-the-town-judge](https://github.com/komaldev-eng/leetcode-code/tree/master/0997-find-the-town-judge) |
 | [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
+| [3843-first-element-with-unique-frequency](https://github.com/komaldev-eng/leetcode-code/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/komaldev-eng/leetcode-code/tree/master/3866-first-unique-even-element) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -421,5 +423,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
+| [3843-first-element-with-unique-frequency](https://github.com/komaldev-eng/leetcode-code/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/komaldev-eng/leetcode-code/tree/master/3866-first-unique-even-element) |
 <!---LeetCode Topics End-->
