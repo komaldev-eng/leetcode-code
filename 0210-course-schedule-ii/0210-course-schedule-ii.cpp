@@ -11,7 +11,7 @@ public:
             adj[preq].push_back(course);
             inDegree[course]++;
         }
-        int count = 0;
+      
         queue<int>q;
         for(int i=0;i<inDegree.size();i++){
             if(inDegree[i]==0){
@@ -22,7 +22,7 @@ public:
             int rv = q.front();
             q.pop();
             ans.push_back(rv);
-            count++;
+          
             for(int nbr : adj[rv]){
               inDegree[nbr]--;
               if(inDegree[nbr]==0){
@@ -30,7 +30,10 @@ public:
               }
             }
         }
-        return count==numCourses ? ans:vector<int>{};
+      if(ans.size() == numCourses){
+        return ans;
+      }
+      return {};
         
     }
 };
