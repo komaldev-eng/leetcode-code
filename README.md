@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/komaldev-eng/leetcode-code/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
+| [1020-number-of-enclaves](https://github.com/komaldev-eng/leetcode-code/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/komaldev-eng/leetcode-code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/komaldev-eng/leetcode-code/tree/master/0997-find-the-town-judge) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/komaldev-eng/leetcode-code/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1019-next-greater-node-in-linked-list](https://github.com/komaldev-eng/leetcode-code/tree/master/1019-next-greater-node-in-linked-list) |
+| [1020-number-of-enclaves](https://github.com/komaldev-eng/leetcode-code/tree/master/1020-number-of-enclaves) |
 | [1646-get-maximum-in-generated-array](https://github.com/komaldev-eng/leetcode-code/tree/master/1646-get-maximum-in-generated-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2574-left-and-right-sum-differences](https://github.com/komaldev-eng/leetcode-code/tree/master/2574-left-and-right-sum-differences) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0994-rotting-oranges](https://github.com/komaldev-eng/leetcode-code/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/komaldev-eng/leetcode-code/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/komaldev-eng/leetcode-code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Design
 |  |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/komaldev-eng/leetcode-code/tree/master/0733-flood-fill) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0994-rotting-oranges](https://github.com/komaldev-eng/leetcode-code/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/komaldev-eng/leetcode-code/tree/master/1020-number-of-enclaves) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -355,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0990-satisfiability-of-equality-equations](https://github.com/komaldev-eng/leetcode-code/tree/master/0990-satisfiability-of-equality-equations) |
+| [1020-number-of-enclaves](https://github.com/komaldev-eng/leetcode-code/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/komaldev-eng/leetcode-code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
