@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/komaldev-eng/leetcode-code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0990-satisfiability-of-equality-equations](https://github.com/komaldev-eng/leetcode-code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1143-longest-common-subsequence](https://github.com/komaldev-eng/leetcode-code/tree/master/1143-longest-common-subsequence) |
+| [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/komaldev-eng/leetcode-code/tree/master/0029-divide-two-integers) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
 ## Tree
 |  |
 | ------- |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/komaldev-eng/leetcode-code/tree/master/0560-subarray-sum-equals-k) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0997-find-the-town-judge](https://github.com/komaldev-eng/leetcode-code/tree/master/0997-find-the-town-judge) |
+| [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
 | [3866-first-unique-even-element](https://github.com/komaldev-eng/leetcode-code/tree/master/3866-first-unique-even-element) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -417,5 +420,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
 | [3866-first-unique-even-element](https://github.com/komaldev-eng/leetcode-code/tree/master/3866-first-unique-even-element) |
 <!---LeetCode Topics End-->
