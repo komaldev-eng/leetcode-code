@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/komaldev-eng/leetcode-code/tree/master/0234-palindrome-linked-list) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/komaldev-eng/leetcode-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0647-palindromic-substrings](https://github.com/komaldev-eng/leetcode-code/tree/master/0647-palindromic-substrings) |
+| [3794-reverse-string-prefix](https://github.com/komaldev-eng/leetcode-code/tree/master/3794-reverse-string-prefix) |
 ## Stack
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/komaldev-eng/leetcode-code/tree/master/1143-longest-common-subsequence) |
 | [2315-count-asterisks](https://github.com/komaldev-eng/leetcode-code/tree/master/2315-count-asterisks) |
 | [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
+| [3794-reverse-string-prefix](https://github.com/komaldev-eng/leetcode-code/tree/master/3794-reverse-string-prefix) |
 ## Bracket Sequences
 |  |
 | ------- |
