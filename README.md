@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/komaldev-eng/leetcode-code/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/komaldev-eng/leetcode-code/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/komaldev-eng/leetcode-code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/komaldev-eng/leetcode-code/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/komaldev-eng/leetcode-code/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/komaldev-eng/leetcode-code/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/komaldev-eng/leetcode-code/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/komaldev-eng/leetcode-code/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/komaldev-eng/leetcode-code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/komaldev-eng/leetcode-code/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/komaldev-eng/leetcode-code/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/komaldev-eng/leetcode-code/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/komaldev-eng/leetcode-code/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/komaldev-eng/leetcode-code/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/komaldev-eng/leetcode-code/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/komaldev-eng/leetcode-code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
@@ -398,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/komaldev-eng/leetcode-code/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/komaldev-eng/leetcode-code/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/komaldev-eng/leetcode-code/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/komaldev-eng/leetcode-code/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/komaldev-eng/leetcode-code/tree/master/0990-satisfiability-of-equality-equations) |
 | [0997-find-the-town-judge](https://github.com/komaldev-eng/leetcode-code/tree/master/0997-find-the-town-judge) |
