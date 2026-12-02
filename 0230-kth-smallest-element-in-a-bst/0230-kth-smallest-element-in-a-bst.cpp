@@ -12,23 +12,31 @@
 class Solution {
 public:
 
-    void inorder(TreeNode* root,vector<int>&ans){
+    void inorder(TreeNode* root,int k ,int& cnt){
         
         if(root == nullptr){
           return;
         }
-        inorder(root->left,ans);
-        ans.push_back(root->val);
-        inorder(root->right,ans);
+        inorder(root->left,k,cnt);
+        cnt++;
+        if(cnt == k){
+            ans = root->val;
+            return;
+        }
+      
+        inorder(root->right,k,cnt);
+
 
     }
+    int ans = -1;
     int kthSmallest(TreeNode* root, int k) {
         if(root == nullptr){
             return -1;
         }
-        vector<int>ans;
-        inorder(root,ans);
-        return ans[k-1];
+        int cnt = 0;
+       
+        inorder(root,k,cnt);
+        return ans;
 
 
     }
