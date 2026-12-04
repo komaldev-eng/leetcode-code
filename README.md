@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/komaldev-eng/leetcode-code/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/komaldev-eng/leetcode-code/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/komaldev-eng/leetcode-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0965-univalued-binary-tree](https://github.com/komaldev-eng/leetcode-code/tree/master/0965-univalued-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/komaldev-eng/leetcode-code/tree/master/1020-number-of-enclaves) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/komaldev-eng/leetcode-code/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/komaldev-eng/leetcode-code/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/komaldev-eng/leetcode-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0965-univalued-binary-tree](https://github.com/komaldev-eng/leetcode-code/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/komaldev-eng/leetcode-code/tree/master/0994-rotting-oranges) |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/komaldev-eng/leetcode-code/tree/master/0079-word-search) |
 | [0257-binary-tree-paths](https://github.com/komaldev-eng/leetcode-code/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/komaldev-eng/leetcode-code/tree/master/0494-target-sum) |
+| [0797-all-paths-from-source-to-target](https://github.com/komaldev-eng/leetcode-code/tree/master/0797-all-paths-from-source-to-target) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Memoization
 |  |
@@ -434,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/komaldev-eng/leetcode-code/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/komaldev-eng/leetcode-code/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/komaldev-eng/leetcode-code/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/komaldev-eng/leetcode-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0990-satisfiability-of-equality-equations](https://github.com/komaldev-eng/leetcode-code/tree/master/0990-satisfiability-of-equality-equations) |
 | [0997-find-the-town-judge](https://github.com/komaldev-eng/leetcode-code/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/komaldev-eng/leetcode-code/tree/master/1791-find-center-of-star-graph) |
@@ -483,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/komaldev-eng/leetcode-code/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/komaldev-eng/leetcode-code/tree/master/0797-all-paths-from-source-to-target) |
 ## Counting
 |  |
 | ------- |
