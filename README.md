@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/komaldev-eng/leetcode-code/tree/master/0647-palindromic-substrings) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/komaldev-eng/leetcode-code/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [3794-reverse-string-prefix](https://github.com/komaldev-eng/leetcode-code/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/komaldev-eng/leetcode-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2315-count-asterisks](https://github.com/komaldev-eng/leetcode-code/tree/master/2315-count-asterisks) |
 | [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
 | [3794-reverse-string-prefix](https://github.com/komaldev-eng/leetcode-code/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/komaldev-eng/leetcode-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
 |  |
 | ------- |
