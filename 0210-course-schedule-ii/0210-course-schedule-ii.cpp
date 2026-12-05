@@ -1,39 +1,80 @@
 class Solution {
 public:
-    vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<int>ans;
-        vector<vector<int>>adj(numCourses);
-        vector<int>inDegree(numCourses,0);
+    
+    bool isCycle(int src, vector<bool>&vis, vector<bool>&rec, vector<vector<int>>& prerequisites){
 
-        for(auto p : prerequisites){
-            int course = p[0];
-            int preq = p[1];
-            adj[preq].push_back(course);
-            inDegree[course]++;
-        }
-      
-        queue<int>q;
-        for(int i=0;i<inDegree.size();i++){
-            if(inDegree[i]==0){
-                q.push(i);
+
+        vis[src] = true;
+        rec[src] = true;
+
+
+        for(int i=0;i<prerequisites.size();i++){
+        int u = prerequisites[i][1];
+        int v = prerequisites[i][0];
+       
+        if(u==src){
+            if(!vis[v]){
+                if(isCycle(v,vis,rec,prerequisites)){
+                return true;
+            }
+            }
+            else if(rec[v]){
+                return true;
             }
         }
-        while(!q.empty()){
-            int rv = q.front();
-            q.pop();
-            ans.push_back(rv);
-          
-            for(int nbr : adj[rv]){
-              inDegree[nbr]--;
-              if(inDegree[nbr]==0){
-                q.push(nbr);
-              }
+       }
+       rec[src] = false;
+       return false;
+    }
+   //toposort function
+
+   void topoSort(int src,vector<bool>&vis2,  stack<int>&st,vector<vector<int>>& prerequisites){
+
+
+        vis2[src] = true;
+
+     for(int i=0;i<prerequisites.size();i++){
+        int u = prerequisites[i][1];
+        int v = prerequisites[i][0];
+       
+        if(u==src){
+            if(!vis2[v]){
+                topoSort(v,vis2,st,prerequisites);
             }
         }
-      if(ans.size() == numCourses){
-        return ans;
-      }
-      return {};
-        
+     }
+     st.push(src);
+   }
+
+
+    vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
+       int v = numCourses;
+       vector<bool>vis(v,false);
+       vector<bool>rec(v,false);
+       vector<int>ans;
+
+       for(int i=0;i<v;i++){
+        if(!vis[i]){
+            if(isCycle(i,vis,rec,prerequisites)){
+                return ans;
+            }
+        }
+       }
+
+       //perform topological sort
+       vector<bool>vis2(v,false);
+       stack<int>st;
+
+       for(int i=0;i<v;i++){
+        if(!vis2[i]){
+            topoSort(i,vis2,st,prerequisites);
+        }
+       }
+       while(!st.empty()){
+        ans.push_back(st.top());
+        st.pop();
+       }
+ return ans;
+
     }
 };
