@@ -1,24 +1,20 @@
 class Solution {
 public:
     int maximum69Number (int num) {
-        vector<int>ans;
-        while(num!=0){
-            int digit = num%10;
-            ans.push_back(digit);
-            num/=10;
-        }
-        reverse(ans.begin(),ans.end());
+      int place = 0;
+      int sixplace = -1;
+      int temp = num;
 
-        int res = 0;
-        for(int i=0;i<ans.size();i++){
-         if(ans[i] == 6){
-            ans[i] = 9;
-            break;
-         }
+      while(temp!=0){
+        int rem = temp%10;
+        if(rem == 6){
+            sixplace = place;
+            
         }
-       for(int i=0;i<ans.size();i++){
-        res = res*10+ans[i];
-       }
-       return res;
+        temp/=10;
+        place++;
+      }
+      if(sixplace == -1) return num;
+      return num + 3*pow(10,sixplace);
     }
 };
