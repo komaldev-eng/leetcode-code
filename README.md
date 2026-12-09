@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/komaldev-eng/leetcode-code/tree/master/0509-fibonacci-number) |
 | [0991-broken-calculator](https://github.com/komaldev-eng/leetcode-code/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/komaldev-eng/leetcode-code/tree/master/1323-maximum-69-number) |
+| [1688-count-of-matches-in-tournament](https://github.com/komaldev-eng/leetcode-code/tree/master/1688-count-of-matches-in-tournament) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bit Manipulation
 |  |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1646-get-maximum-in-generated-array](https://github.com/komaldev-eng/leetcode-code/tree/master/1646-get-maximum-in-generated-array) |
+| [1688-count-of-matches-in-tournament](https://github.com/komaldev-eng/leetcode-code/tree/master/1688-count-of-matches-in-tournament) |
 ## Binary Search
 |  |
 | ------- |
