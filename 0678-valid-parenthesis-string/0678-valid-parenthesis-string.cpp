@@ -1,38 +1,28 @@
 class Solution {
 public:
     bool checkValidString(string s) {
-        int open = 0;
-        int star = 0;
+        int mini = 0;
+        int maxi = 0;
+        
         for(int i=0;i<s.size();i++){
-            if(s[i] == '(') open++;
-            else if(s[i]=='*') star++;
-            else if(s[i]==')') {
-            if(open>0){
-                open--;
+            if(s[i]=='(')
+            {
+                mini += 1;
+                maxi+=1;
             }
-            else if(star>0) star--;
-            else return false;
+            else if(s[i]=='*'){
+                 mini -= 1;
+                maxi+=1;
             }
+            else {
+                 mini -= 1;
+                maxi-=1;
+            }
+            if(mini<0) mini = 0;
+            if(maxi<0) return false;
+
         }
-
-        if(open == 0) return true;
-
-        int close = 0;
-        star = 0;
-
-         for(int i=s.size();i>=0;i--){
-            if(s[i] == ')') close++;
-            else if(s[i]=='*') star++;
-            else if(s[i]=='(') {
-            if(close>0){
-                close--;
-            }
-            else if(star>0) star--;
-            else return false;
-            }
-        }
-        return true;
-
+       return mini==0;
       
     }
 };
