@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/komaldev-eng/leetcode-code/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/komaldev-eng/leetcode-code/tree/master/0509-fibonacci-number) |
 | [0991-broken-calculator](https://github.com/komaldev-eng/leetcode-code/tree/master/0991-broken-calculator) |
+| [1323-maximum-69-number](https://github.com/komaldev-eng/leetcode-code/tree/master/1323-maximum-69-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bit Manipulation
 |  |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/komaldev-eng/leetcode-code/tree/master/0948-bag-of-tokens) |
 | [0991-broken-calculator](https://github.com/komaldev-eng/leetcode-code/tree/master/0991-broken-calculator) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/komaldev-eng/leetcode-code/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1323-maximum-69-number](https://github.com/komaldev-eng/leetcode-code/tree/master/1323-maximum-69-number) |
 | [1328-break-a-palindrome](https://github.com/komaldev-eng/leetcode-code/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/komaldev-eng/leetcode-code/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/komaldev-eng/leetcode-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
