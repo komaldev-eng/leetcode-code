@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/komaldev-eng/leetcode-code/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1646-get-maximum-in-generated-array](https://github.com/komaldev-eng/leetcode-code/tree/master/1646-get-maximum-in-generated-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/komaldev-eng/leetcode-code/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2136-earliest-possible-day-of-full-bloom](https://github.com/komaldev-eng/leetcode-code/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2256-minimum-average-difference](https://github.com/komaldev-eng/leetcode-code/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/komaldev-eng/leetcode-code/tree/master/2574-left-and-right-sum-differences) |
 | [3843-first-element-with-unique-frequency](https://github.com/komaldev-eng/leetcode-code/tree/master/3843-first-element-with-unique-frequency) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1328-break-a-palindrome](https://github.com/komaldev-eng/leetcode-code/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/komaldev-eng/leetcode-code/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/komaldev-eng/leetcode-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2136-earliest-possible-day-of-full-bloom](https://github.com/komaldev-eng/leetcode-code/tree/master/2136-earliest-possible-day-of-full-bloom) |
 ## Hash Table
 |  |
 | ------- |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/komaldev-eng/leetcode-code/tree/master/0435-non-overlapping-intervals) |
 | [0948-bag-of-tokens](https://github.com/komaldev-eng/leetcode-code/tree/master/0948-bag-of-tokens) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/komaldev-eng/leetcode-code/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2136-earliest-possible-day-of-full-bloom](https://github.com/komaldev-eng/leetcode-code/tree/master/2136-earliest-possible-day-of-full-bloom) |
 ## Merge Sort
 |  |
 | ------- |
