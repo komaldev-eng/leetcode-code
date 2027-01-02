@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/komaldev-eng/leetcode-code/tree/master/1143-longest-common-subsequence) |
 | [1328-break-a-palindrome](https://github.com/komaldev-eng/leetcode-code/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/komaldev-eng/leetcode-code/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1796-second-largest-digit-in-a-string](https://github.com/komaldev-eng/leetcode-code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/komaldev-eng/leetcode-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/komaldev-eng/leetcode-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/komaldev-eng/leetcode-code/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0959-regions-cut-by-slashes](https://github.com/komaldev-eng/leetcode-code/tree/master/0959-regions-cut-by-slashes) |
 | [0997-find-the-town-judge](https://github.com/komaldev-eng/leetcode-code/tree/master/0997-find-the-town-judge) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/komaldev-eng/leetcode-code/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/komaldev-eng/leetcode-code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/komaldev-eng/leetcode-code/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2351-first-letter-to-appear-twice](https://github.com/komaldev-eng/leetcode-code/tree/master/2351-first-letter-to-appear-twice) |
 | [3843-first-element-with-unique-frequency](https://github.com/komaldev-eng/leetcode-code/tree/master/3843-first-element-with-unique-frequency) |
